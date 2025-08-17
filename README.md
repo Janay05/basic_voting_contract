@@ -24,7 +24,7 @@ Once deployed, the contract can be found at the following address on the Stacks 
 
 **Mainnet:** `[Your Deployed Mainnet Contract Address Will Go Here]`
 
-**Testnet:** `[Your Deployed Testnet Contract Address Will Go Here]`
+**Testnet:** `STA5BR850TZT0THZDVE7H8PC7MQH04B88V3VP03A.basicvotingcontract`
 
 <img width="1898" height="828" alt="image" src="https://github.com/user-attachments/assets/9bc67e99-ea18-4faf-9879-83fdd196d82e" />
 
