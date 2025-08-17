@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Basic Voting DApp</title>
+</head>
+<body>
+    <h1>Clarity Voting</h1>
+    <button id="connect-wallet">Connect Wallet</button>
+    <hr>
+    <h3>Cast Your Vote</h3>
+    <button id="vote-yes">Vote Yes</button>
+    <button id="vote-no">Vote No</button>
+    <hr>
+    <h3>Results</h3>
+    <button id="get-votes">Get Vote Counts</button>
+    <p>Yes Votes: <span id="yes-count">...</span></p>
+    <p>No Votes: <span id="no-count">...</span></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/@stacks/connect@7/dist/umd/index.umd.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
