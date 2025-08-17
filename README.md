@@ -26,4 +26,5 @@ Once deployed, the contract can be found at the following address on the Stacks 
 
 **Testnet:** `[Your Deployed Testnet Contract Address Will Go Here]`
 
-<img width="1793" height="758" alt="image" src="https://github.com/user-attachments/assets/f9b8d50f-6647-4a72-8332-d259ce35c873" />
+<img width="1898" height="828" alt="image" src="https://github.com/user-attachments/assets/9bc67e99-ea18-4faf-9879-83fdd196d82e" />
+
